@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site da Loly ♡ </title>
+  <style>
+    .videos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(106, 27, 154, 0.1);
+  background-color: white;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #6a1b9a;
+}
+
+.card a {
+  color: #8e24aa;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f0fa;
+      color: #4a148c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #6a1b9a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 2rem;
+    }
+
+    .contato-topo {
+      background-color: #ede7f6;
+      padding: 15px 20px;
+      color: #4a148c;
+      font-size: 1rem;
+      text-align: center;
+    }
+    .contato-topo div {
+      margin: 5px 0;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    
+
+    .sobre-mim-container {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .sobre {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .foto-pessoal {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(106, 27, 154, 0.3);
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .galeria figure {
+      width: 180px;
+      text-align: center;
+    }
+
+    .galeria img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(106, 27, 154, 0.3);
+    }
+
+    .galeria figcaption {
+      margin-top: 5px;
+      font-weight: 600;
+    }
+
+    .videos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      width: 300px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(106, 27, 154, 0.1);
+      background-color: white;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #6a1b9a;
+    }
+
+    .card a {
+      color: #8e24aa;
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      box-shadow: 0 2px 5px rgba(106, 27, 154, 0.1);
+    }
+
+    th, td {
+      border: 1px solid #ce93d8;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #e1bee7;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f3e5f5;
+    }
+
+    
+    footer {
+  background-color: #4a148c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.95rem;
+  margin-top: 60px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+    section > *:first-child {
+  text-align: center;
+  color: #6a1b9a;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+.sites-tecnologia {
+  list-style-type: none;
+  padding-left: 0;
+  font-size: 1.2rem;
+  color: #6a1b9a;
+}
+
+.sites-tecnologia li {
+  margin-bottom: 10px;
+}
+
+.sites-tecnologia a {
+  color: #8e24aa;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.sites-tecnologia a:hover {
+  text-decoration: underline;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    Site da Loly
+  </header>
+
+  <!-- CONTATO -->
+  <div class="contato-topo">
+    <div><strong>Email pessoal:</strong> lorenamacieldeoliveira779@gmail.com</div>
+    <div><strong>Email escolar:</strong> lorenamacielifpr@gmail.com</div>
+    <div><strong>Telefone:</strong> (44) 99946-8215</div>
+  </div>
+
+  <main>
+
+    <!-- SOBRE MIM -->
+    <section>
+      <h2>Sobre Mim</h2>
+      <div class="sobre-mim-container">
+        <p class="sobre">
+          Oi, meu nome é Lorena Maciel de Oliveira, tenho 17 anos, moro em Umuarama - Paraná e frequento o Instituto Federal do Paraná (IFPR).
+        </p>
+        <img src="lorena.jpg" alt="Minha Foto" class="foto-pessoal">
+      </div>
+    </section>
+
+    <!-- COMIDAS FAVORITAS -->
+    <section>
+      <h2>Minhas Comidas Favoritas</h2>
+      <div class="galeria">
+        <figure><img src="churrasco.jpg" alt="Churrasco"><figcaption>Churrasco</figcaption></figure>
+        <figure><img src="batata.jfif" alt="Batata Frita"><figcaption>Batata frita com ketchup</figcaption></figure>
+        <figure><img src="x salada.jfif" alt="X Salada"><figcaption>X Salada</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- DOCES FAVORITOS -->
+    <section>
+      <h2>Doces Favoritos</h2>
+      <div class="galeria">
+        <figure><img src="brigadeiro de colher.jpg" alt="Brigadeiro de colher"><figcaption>Brigadeiro de colher</figcaption></figure>
+        <figure><img src="choco oreo.png" alt="Chocolate Laka oreo"><figcaption>Chocolate Laka</figcaption></figure>
+        <figure><img src="milk.webp" alt="Milk Shake"><figcaption>Milk Shake</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- LIVRO FAVORITO -->
+    <section>
+      <h2>Meu Livro Favorito</h2>
+      <div class="galeria">
+        <figure><img src="todas as flores.jpg" alt="Livro"><figcaption>Todas as flores que não te enviei</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- HORÁRIOS -->
+<section>
+  <h2>Meus Horários Acadêmicos</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Seg</th>
+        <th>Ter</th>
+        <th>Qua</th>
+        <th>Qui</th>
+        <th>Sex</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>08:00 - 08:50</td>
+        <td>matemática III</td>
+        <td>física</td>
+        <td>filosofia</td>
+        <td>edu física</td>
+        <td>redes comp</td>
+      </tr>
+      <tr>
+        <td>08:50 - 09:40</td>
+        <td>matemática III</td>
+        <td>sociologia</td>
+        <td>filosofia</td>
+        <td>edu física</td>
+        <td>redes comp</td>
+      </tr>
+      <tr>
+        <td>09:55 - 10:45</td>
+        <td>português</td>
+        <td>matemática III</td>
+        <td> geografia</td>
+        <td>linguagem prog</td>
+        <td>TecWeb I</td>
+      </tr>
+      <tr>
+        <td>10:45 - 11:35</td>
+        <td>português</td>
+        <td>inglês </td>
+        <td>geografia</td>
+        <td>linguagem prog</td>
+        <td>TecWeb I</td>
+      </tr>
+      <tr>
+        <td>11:35 - 12:25</td>
+        <td>geografia</td>
+        <td>inglês</td>
+        <td>---</td>
+        <td>linguagem prog</td>
+        <td>TecWeb I</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+
+            <!-- VÍDEOS FAVORITOS -->
+            <section>
+              <h2>Meus Vídeos Favoritos</h2>
+              <div class="videos-grid">
+            
+                <!-- Rihanna -->
+                <div class="card">
+                  <img src="https://img.youtube.com/vi/Mx_OexsUI2M/0.jpg" alt="Rihanna - Lift Me Up">
+                  <div class="card-body">
+                    <div class="card-title">Rihanna - Lift Me Up</div>
+                    <a href="https://youtu.be/Mx_OexsUI2M" target="_blank">Assistir no YouTube</a>
+                  </div>
+                </div>
+            
+                <!-- Ed Sheeran -->
+                <div class="card">
+                  <img src="https://img.youtube.com/vi/lp-EO5I60KA/0.jpg" alt="Ed Sheeran - Thinking Out Loud">
+                  <div class="card-body">
+                    <div class="card-title">Ed Sheeran - Thinking Out Loud</div>
+                    <a href="https://youtu.be/lp-EO5I60KA" target="_blank">Assistir no YouTube</a>
+                  </div>
+                </div>
+            
+                <!-- John Legend -->
+                <div class="card">
+                  <img src="https://img.youtube.com/vi/450p7goxZqg/0.jpg" alt="John Legend - All of Me">
+                  <div class="card-body">
+                    <div class="card-title">John Legend - All of Me</div>
+                    <a href="https://youtu.be/450p7goxZqg" target="_blank">Assistir no YouTube</a>
+                  </div>
+                </div>
+            
+              </div>
+            </section>
+            <!-- SÉRIES E FILMES FAVORITOS -->
+<section>
+  <h2>Séries e Filmes Favoritos</h2>
+  <div class="galeria">
+    <!-- Filmes -->
+    <figure>
+      <img src="1 bebe.jfif" alt="Se Beber, Não Case!">
+      <figcaption>Se Beber, Não Case! 1</figcaption>
+    </figure>
+    <figure>
+      <img src="2 bebe.avif" alt="Se Beber, Não Case! 2">
+      <figcaption>Se Beber, Não Case! 2</figcaption>
+    </figure>
+    <figure>
+      <img src="3 bebe.webp" alt="Se Beber, Não Case! 3">
+      <figcaption>Se Beber, Não Case! 3</figcaption>
+    </figure>
+
+    <!-- Séries -->
+    <figure>
+      <img src="grey.jfif" alt="Grey's Anatomy" style="height:130px; width:auto;">
+      <figcaption>Grey's Anatomy</figcaption>
+    </figure>
+    <figure>
+      <img src="mundo sombrio.webp" alt="Mundo Sombrio de Sabrina" style="height:130px; width:auto;">
+      <figcaption>Mundo Sombrio de Sabrina</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ESPORTES -->
+<section>
+  <h2>Esportes</h2>
+  <ul>
+    <li>Vôlei</li>
+    <li>Beets</li>
+  </ul>
+<!-- MEUS SITES DE TECNOLOGIA -->
+<section>
+  <h2>Meus Sites de Tecnologia</h2>
+  <ul class="sites-tecnologia">
+    <li><a href="https://getbootstrap.com/" target="_blank" rel="noopener noreferrer">Bootstrap</a></li>
+    <li><a href="https://canaltech.com.br/" target="_blank" rel="noopener noreferrer">Canaltech</a></li>
+    <li><a href="https://tecnoblog.net/" target="_blank" rel="noopener noreferrer">Tecnoblog</a></li>
+  </ul>
+</section>
+
+
+</section>
+
+<footer>
+  <p>© 2025 Site da Loly.</p>
+  <p>Desenvolvido com 💜 por Lorena Maciel de Oliveira</p>
+</footer>
+
+
