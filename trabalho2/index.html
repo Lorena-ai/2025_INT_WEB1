@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cacau Gourmet - Doceria</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <style>
+    /* Rodapé chocolate com granulados coloridos */
+    footer {
+      background-color: #7B3F00; /* chocolate */
+      color: rgb(255, 255, 255);
+      padding: 2rem 1rem;
+      position: relative;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Granulados coloridos */
+    .granulado {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      position: absolute;
+      animation: granuladoMove 6s linear infinite;
+    }
+
+    .granulado:nth-child(1) {
+      background: #F4A261; /* laranja */
+      top: 10%;
+      left: 15%;
+      animation-delay: 0s;
+    }
+    .granulado:nth-child(2) {
+      background: #E76F51; /* vermelho */
+      top: 70%;
+      left: 25%;
+      animation-delay: 2s;
+    }
+    .granulado:nth-child(3) {
+      background: #2A9D8F; /* verde água */
+      top: 30%;
+      left: 75%;
+      animation-delay: 4s;
+    }
+    .granulado:nth-child(4) {
+      background: #E9C46A; /* amarelo */
+      top: 80%;
+      left: 85%;
+      animation-delay: 1s;
+    }
+
+    @keyframes granuladoMove {
+      0% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-10px) translateX(10px);}
+      100% { transform: translateY(0) translateX(0);}
+    }
+
+    /* Foto circular na seção equipe */
+    .team-photo {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 auto 1rem auto;
+      display: block;
+      border: 3px solid #7B3F00;
+    }
+
+    /* Seções com espaçamento */
+    section {
+      padding: 4rem 0;
+    }
+
+    /* Títulos das seções */
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #7B3F00;
+      font-weight: 700;
+    }
+
+    /* Navbar sticky */
+    nav.navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1030;
+      background-color: #fff;
+      box-shadow: 0 2px 4px rgb(0 0 0 / 0.1);
+}
+
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarScroll" data-bs-offset="70" tabindex="0">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Cacau Gourmet</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarScroll"
+      aria-controls="navbarScroll"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Produtos
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#produtos">Doces Tradicionais</a></li>
+            <li><a class="dropdown-item" href="#produtos">Brigadeiros Gourmet</a></li>
+            <li><a class="dropdown-item" href="#produtos">Tortas</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Equipe
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#equipe">Nosso Time</a></li>
+            <li><a class="dropdown-item" href="#depoimentos">Depoimentos</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#sobre">Sobre</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search" onsubmit="event.preventDefault(); alert('Busca não implementada');">
+        <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar" />
+        <button class="btn btn-outline-success" type="submit">Buscar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Carousel -->
+<section id="home" class="container-fluid p-0">
+  <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="TRUFAS CARROSE.webp" class="d-block w-100" alt="Imagem 1 - Doces" />
+      </div>
+      <div class="carousel-item">
+        <img src="BRIGADEIRO CARROSEL.jpg" class="d-block w-100" alt="Imagem 2 - Chocolates" />
+      </div>
+      <div class="carousel-item">
+        <img src="TORTA CARROSEL.jpg" class="d-block w-100" alt="Imagem 3 - Brigadeiros" />
+      </div>
+    </div>
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+</section>
+
+<!-- Seção Sobre -->
+<section id="sobre" class="container">
+  <h2 class="section-title">Sobre a Cacau Gourmet</h2>
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <p style="font-size: 1.2rem;">
+        A Cacau Gourmet é uma doceria especializada em delícias feitas com o melhor cacau, oferecendo uma
+        experiência única para os amantes de chocolate, nossos produtos são feitos artesanalmente com ingredientes
+        selecionados para garantir sabor e qualidade em cada mordida,
+
+        mais do que doces, entregamos momentos de felicidade.
+        Cada brigadeiro, torta ou trufa é produzido com carinho, criatividade e um toque especial que só a Cacau Gourmet tem,
+        nossa missão é adoçar o dia dos nossos clientes e tornar cada ocasião ainda mais especial — seja uma festa, presente ou aquela pausa merecida no meio da rotina.
+      </p>
+      <p>
+        Fundada em 2023, nossa missão é adoçar a vida dos nossos clientes com doces que trazem alegria e momentos
+        especiais e único para você.
+       
+      </p>
+    </div>
+    <div class="col-md-6">
+      <img
+        src="SOBRE NOS FOTO.webp"
+        alt="Doces Cacau Gourmet"
+        class="img-fluid rounded shadow"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Seção Produtos -->
+<section id="produtos" class="container">
+  <h2 class="section-title">Nossos Produtos</h2>
+  <div class="row justify-content-center gap-3">
+    <div class="card" style="width: 18rem;">
+      <img src="brigadeiros.png" class="card-img-top" alt="Doce 1" />
+      <div class="card-body">
+        <h5 class="card-title">Brigadeiro Gourmet</h5>
+        <p class="card-text">Delicioso brigadeiro com ingredientes selecionados e recheios exclusivos.</p>
+        <a href="#" class="btn btn-primary">Saiba mais</a>
+      </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+      <img src="torta.webp" class="card-img-top" alt="Doce 2" />
+      <div class="card-body">
+        <h5 class="card-title">Tortas de Chocolate</h5>
+        <p class="card-text">Tortas cremosas e irresistíveis para qualquer ocasião especial.</p>
+        <a href="#" class="btn btn-primary">Saiba mais</a>
+      </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+      <img src="TRUFAS J.jpg" class="card-img-top" alt="Doce 3" />
+      <div class="card-body">
+        <h5 class="card-title">Trufas Finas</h5>
+        <p class="card-text">Trufas artesanais feitas com o melhor cacau para um sabor intenso.</p>
+        <a href="#" class="btn btn-primary">Saiba mais</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Seção Pedidos -->
+
+<section id="pedido" class="container my-5">
+    <h2 class="text-center mb-4" style="color: #7B3F00;">Faça seu Pedido</h2>     
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="sabor" class="form-label">Sabor</label>
+          <select class="form-select" id="sabor" required>
+            <option value="" selected>Escolha o sabor</option>
+            <option value="brigadeiro">Brigadeiro</option>
+            <option value="trufa">Trufa</option>
+            <option value="torta">Torta</option>
+            <option value="brownie">Brownie</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+  
+        <div class="col-md-3">
+          <label for="quantidade" class="form-label">Quantidade</label>
+          <input type="number" class="form-control" id="quantidade" min="1" placeholder="Qtd" required>
+        </div>
+  
+        <div class="col-md-3">
+          <label for="tipoQuantidade" class="form-label">Tipo</label>
+          <select class="form-select" id="tipoQuantidade" required>
+            <option value="" selected>Unidade / Kg</option>
+            <option value="unidade">Unidade</option>
+            <option value="kg">Kg</option>
+          </select>
+        </div>
+  
+        <div class="col-md-6">
+          <label for="nome" class="form-label">Nome</label>
+          <input type="text" class="form-control" id="nome" placeholder="Seu nome" required>
+        </div>
+  
+        <div class="col-md-6">
+          <label for="telefone" class="form-label">Telefone</label>
+          <input type="tel" class="form-control" id="telefone" placeholder="(99) 99999-9999" required>
+        </div>
+  
+        <div class="col-md-6">
+          <label for="dataPedido" class="form-label">Data para entrega</label>
+          <input type="date" class="form-control" id="dataPedido" required>
+        </div>
+  
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+        </div>
+      </div>
+    </form>
+  </section>
+  
+
+
+
+
+<!-- Seção Equipe -->
+<section id="equipe" class="container">
+  <h2 class="section-title">Nossa Equipe especializada</h2>
+  <div class="row justify-content-center gap-4">
+    <div class="card text-center" style="width: 18rem;">
+      <img src="confeiteira chef.jpg" alt="Beca Milano" class="team-photo" />
+      <div class="card-body">
+        <h5 class="card-title">Beca Milano </h5>
+        <p class="card-text">Confeiteira Chef</p>
+      </div>
+    </div>
+    <div class="card text-center" style="width: 18rem;">
+      <img src="especialista em chocolate.jpg" alt="Bernardo Romão" class="team-photo" />
+      <div class="card-body">
+        <h5 class="card-title">Bernardo Romão</h5>
+        <p class="card-text">Especialista em Chocolates</p>
+      </div>
+    </div>
+    <div class="card text-center" style="width: 18rem;">
+      <img src="atendente doceria.jpg" alt="Ana Suzan" class="team-photo" />
+      <div class="card-body">
+        <h5 class="card-title">Ana Suzan</h5>
+        <p class="card-text">Atendimento ao Cliente</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Seção Depoimentos -->
+<section id="depoimentos" class="container">
+  <h2 class="section-title">Depoimentos</h2>
+  <div id="depoimentosCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner text-center">
+      <div class="carousel-item active">
+        <blockquote class="blockquote">
+          <p class="mb-4">
+            "Os doces da Cacau Gourmet são simplesmente maravilhosossss Sempre fresquinhos e muito saborosos."
+          </p>
+          <footer class="blockquote-footer">Joana M., cliente fiel</footer>
+        </blockquote>
+      </div>
+      <div class="carousel-item">
+        <blockquote class="blockquote">
+          <p class="mb-4">"Atendimento impecável e produtos de altíssima qualidade, Recomendo de olhos fechadosss!!!!"</p>
+          <footer class="blockquote-footer">Lucas F., amante de chocolate</footer>
+        </blockquote>
+      </div>
+      <div class="carousel-item">
+        <blockquote class="blockquote">
+          <p class="mb-4">"Os brigadeiros são os melhores que já provei. Parabéns pela dedicação e carinho!"</p>
+          <footer class="blockquote-footer">Fernanda S., cliente satisfeita</footer>
+        </blockquote>
+      </div>
+    </div>
+    <button
+      class="carousel-control-prev"
+      type="button"
+      data-bs-target="#depoimentosCarousel"
+      data-bs-slide="prev"
+    >
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#depoimentosCarousel"
+      data-bs-slide="next"
+    >
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <span class="granulado"></span>
+  <span class="granulado"></span>
+  <span class="granulado"></span>
+  <span class="granulado"></span>
+
+  <p>© 2025 Cacau Gourmet. Todos os direitos reservados.</p>
+  <div>
+    <a href="#" aria-label="Facebook" class="text-white mx-2 fs-4"><i class="bi bi-facebook"></i></a>
+    <a href="#" aria-label="Instagram" class="text-white mx-2 fs-4"><i class="bi bi-instagram"></i></a>
+    <a href="#" aria-label="Twitter" class="text-white mx-2 fs-4"><i class="bi bi-twitter"></i></a>
+    <a href="#" aria-label="WhatsApp" class="text-white mx-2 fs-4"><i class="bi bi-whatsapp"></i></a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
